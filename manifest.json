@@ -1,7 +1,7 @@
 {
 	"manifest_version": 3,
 	"name": "OppAlerts Link Building Tools & PageRank History",
-	"version": "0.2.0",
+	"version": "1.0.0",
 	"description": "Link building tools for AI search visibility and SEO. See a site's PageRank, its PageRank history, and who to contact.",
 	"minimum_chrome_version": "116",
 	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7euNbZuAFQLiUK6C/3dIbN4HVePd4gf563/wOec2mZ/yxiGSh45Y4BsDRSJM1cX55q8TLigd24abKQYFMY0xrun+INNQ6YaXX2aZAMtqO5ySOO5B5bYES6+Oa/bysKZsdhsbedkOpP7oyQRMgHKvuBJL9CKlX6hxWYcJcxiEnC2minzyVpaN4kfrqPEcdXzrWRWXJjiVOVFQK0KudmleT8dnbZMO8nATqXOaZ+XPZrqv+EGXYXXoZkI5dEQlfF+tB9mHeciTNeH/TtlD2j7CbcMcwGvzL4qZHau/VkyKhoxk/y+093B8ssDz/JvSzvg0UwShjsAYX14cG/gvjHslVwIDAQAB",
