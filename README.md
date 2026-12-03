@@ -16,7 +16,8 @@ and PR research.
 
 ## Install
 
-The Chrome Web Store link goes here when the store listing is live.
+Install it from the Chrome Web Store:
+https://chromewebstore.google.com/detail/oppalerts-link-building-t/hfjpihjnoeiemkcckdofjonomiemjjed
 
 ## What it does
 
